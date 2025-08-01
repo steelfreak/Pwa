@@ -1,0 +1,36 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+  background: #f0f0f0;
+}
+
+#light {
+  width: 100px;
+  height: 100px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  background-color: #444;
+  box-shadow: none;
+  transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.light-on {
+  background-color: #ffd700; /* bright yellow */
+  box-shadow: 0 0 20px 5px #ffd700;
+}
+
+.light-off {
+  background-color: #444;
+  box-shadow: none;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+}
